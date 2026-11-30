@@ -1,0 +1,13 @@
+{
+  "name": "NEC Study Materials",
+  "short_name": "NEC Study",
+  "description": "Free R23 B.Tech notes, unit PDFs and CSE syllabi for Narasaraopeta Engineering College students.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    { "src": "/nec-logo.png", "sizes": "any", "type": "image/png", "purpose": "any" }
+  ]
+}
